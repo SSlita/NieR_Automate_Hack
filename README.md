@@ -3,6 +3,12 @@
 > Un mini-jeu de hack inspiré des séquences de piratage de **9S** dans *NieR: Automata*.  
 > Développé avec **Unity 2022.3** — 3D Core.
 
+## Aperçu
+
+| Menu principal | En jeu |
+|:--------------:|:------:|
+| <img src=".github/images/menu.png" width="400"> | <img src=".github/images/ingame.png" width="400"> |
+
 ---
 
 ## Description
@@ -22,7 +28,7 @@ Le jeu se compose de **3 niveaux** de difficulté croissante, chacun avec ses pr
 ### Cloner le projet
 
 ```bash
-git clone https://github.com/votre-pseudo/NieR_Automate_Hack.git
+git clone https://github.com/SSlita/NieR_Automate_Hack.git
 ```
 
 ### Ouvrir dans Unity
@@ -41,8 +47,8 @@ git clone https://github.com/votre-pseudo/NieR_Automate_Hack.git
 ---
 
 ## Contrôles
-
 | Action | Touche |
+|:------:|--------|
 | Se déplacer | `Z` `Q` `S` `D` ou flèches directionnelles |
 | Viser | Souris |
 | Tirer | Clic gauche |
@@ -60,6 +66,7 @@ git clone https://github.com/votre-pseudo/NieR_Automate_Hack.git
 ## Ennemis
 
 | Ennemi | Description |
+|:------:|-------------|
 | **Ennemi de base** | Se déplace vers le joueur et tire des rafales de boules oranges |
 | **Ennemi statique** | Ne bouge pas mais tire des boules noires **indestructibles** |
 | **Ennemi blindé** | Protégé par un bouclier blanc — vulnérable uniquement **par derrière** |
